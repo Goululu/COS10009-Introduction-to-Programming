@@ -1,6 +1,10 @@
 # Swinburne COS10009 - Introduction to Programming
 Ruby Programming language is used to learn how to produce structured programs.
 
+## Documentation
+
+- See the comprehensive API reference with usage examples in `docs/API.md`.
+
 ## Syllabus
 
 | Lecture                                                           | Title / Contents     | Materials                                                                | Project / Exercise                                      |
